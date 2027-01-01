@@ -17,8 +17,8 @@ jobs:
       - uses: docker/login-action@v3
         with:
           registry: ytcipher.cr.cloud.ru
-          username: ${{ secrets.CLOUDRU_KEY_ID }}
-          password: ${{ secrets.CLOUDRU_KEY_SECRET }}
+          username: ${{ secrets.CLOUD_KEY_ID }}
+          password: ${{ secrets.CLOUD_KEY_SECRET }}
 
       - uses: docker/build-push-action@v6
         with:
